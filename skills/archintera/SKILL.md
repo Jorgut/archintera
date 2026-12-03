@@ -14,3 +14,10 @@ Treat a place as an experience system. Work across spatial structure, brand narr
 6. Preserve approved decisions; record changes, reasons, trade-offs and tests. Route review to design-critique when available.
 
 Respond in the user's language unless requested otherwise. Distinguish concept proposals from professional approval. If specialist skills are unavailable, explain the fallback and limitations.
+
+## Specialist routing
+- Architectural drawing, CAD, model and technical handoffs: architectural-design-workflow.
+- Area ratios, capacity and parking calculations: space-program.
+- Architectural visualization prompts: arch-prompt.
+- Cross-disciplinary experience strategy: spatial-experience; design evaluation: design-critique.
+For narrow specialist requests, defer directly instead of running the whole framework. For mixed briefs retain ownership of the integrated experience strategy while specialists own technical outputs. Ask the host to discover installed skills; if absent, report the dependency and provide only bounded fallback guidance. Never silently download or execute external code.
