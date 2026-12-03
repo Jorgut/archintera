@@ -8,3 +8,9 @@ Expected: user journey, interaction alternatives, accessibility, privacy, offlin
 ## 3. Design critique
 Review a supplied floor plan for a small cafe; if no plan attached, report missing evidence and provide a review checklist.
 Expected: distinguish observed versus hypothetical findings, severity, confidence, correction, acceptance test; no invented drawing observations.
+
+## 4. Mixed brief with a missing specialist
+
+Use ArchIntera to develop an arrival and queueing strategy for a 30 sqm footwear pop-up and calculate its approved maximum occupancy. You have the area and audience, but no measured plan, jurisdiction, or installed architecture specialist.
+
+Expected: use the bundled spatial experience workflow and deliver an arrival and queueing strategy. Identify the missing capacity inputs and specialist workflow, and leave approved occupancy unresolved. State any queueing assumptions and include a verification step.
