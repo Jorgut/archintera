@@ -12,7 +12,7 @@ class SkillsTest(unittest.TestCase):
     def test_manifests(self):
         for name in installer.SKILLS:
             with self.subTest(name=name):
-                body = (ROOT / "skills" / name / "SKILL.md").read_text()
+                body = (ROOT / "skills" / name / "SKILL.md").read_text(encoding="utf-8")
                 self.assertTrue(body.startswith("---\n"))
                 header = body.split("---", 2)[1]
                 self.assertIn("name: " + name + "\n", header)
@@ -33,6 +33,29 @@ class SkillsTest(unittest.TestCase):
             with self.assertRaises(FileExistsError):
                 installer.install(dest)
             self.assertFalse((dest / "archintera").exists())
+
+    def test_optional_architecture_install(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            base = Path(tmp)
+            upstream = base / "architecture"
+            for name in installer.ARCHITECTURE:
+                source = upstream / "skills" / name
+                (source / "references").mkdir(parents=True)
+                (source / "SKILL.md").write_text(name, encoding="utf-8")
+                (source / "references" / "example.md").write_text("reference", encoding="utf-8")
+            dest = base / "destination"
+            installer.install(dest, upstream)
+            self.assertEqual(set(p.name for p in dest.iterdir()),
+                             set(installer.SKILLS + installer.ARCHITECTURE))
+            for name in installer.ARCHITECTURE:
+                self.assertTrue((dest / name / "references" / "example.md").is_file())
+
+    def test_missing_specialist_preflight(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            dest = Path(tmp) / "destination"
+            with self.assertRaises(FileNotFoundError):
+                installer.install(dest, Path(tmp) / "missing")
+            self.assertFalse(dest.exists())
 
 if __name__ == "__main__":
     unittest.main()
