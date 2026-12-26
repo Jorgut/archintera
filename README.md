@@ -1,5 +1,9 @@
 # ArchIntera
 
+[<img src="brand/assets/arxintera-05b-red-n.png" alt="ARXINTERA · 界构" width="160" height="160">](brand/README.md)
+
+[ARXINTERA · 界构 · Brand assets / 品牌资产](brand/README.md)
+
 Interdisciplinary design agent framework for architecture, spatial experience, HCI and AI-assisted design.
 
 跨学科设计 Agent 框架，连接建筑、空间体验、品牌与数字交互。
