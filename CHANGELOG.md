@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Introduce ArxIxD series credits, research notes and a pilot storyboard for library wayfinding.
 - Adopt ARXINTERA and the `arxintera` skill. Retain `archintera` as an explicit compatibility alias.
 - Preserve the original ArchIntera artwork in the brand archive.
 

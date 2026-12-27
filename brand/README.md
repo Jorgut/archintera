@@ -25,6 +25,10 @@ The interlocking **x** spans the former **ch** position and matches the height o
 | White 白 | `#FFFFFF` | arx · tera |
 | Red 红 | `#FF0000` | i · n |
 
+## 研究系列 / Research series
+
+[ArxIxD · Architecture × Interaction Design](arxixd/README.md)
+
 ## Archive / 历史版本
 
 [ArchIntera original PNG / 旧版原图](archive/archintera/archintera-original.png) · Historical reference only. Use **ARXINTERA 05B Red n** for new work. 新项目统一使用上方的 **ARXINTERA 05B 红色 n**。

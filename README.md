@@ -10,6 +10,10 @@ Interdisciplinary design agent framework for architecture, spatial experience, H
 
 **Status:** v0.1.0 development preview. Agent behavior and host compatibility require validation.
 
+## ArxIxD · Architecture × Interaction Design
+
+[栏目定位与视觉用法 / Series identity](brand/arxixd/README.md) · [研究笔记 / Research](research/arxixd/README.md) · [影像目录 / Episodes](media/arxixd/README.md)
+
 ## Skills
 
 | Skill | Purpose |
