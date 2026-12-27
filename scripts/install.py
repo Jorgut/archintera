@@ -1,9 +1,9 @@
-"""Install ArchIntera and optionally a reviewed local architecture skill checkout."""
+"""Install ARXINTERA and optionally a reviewed local architecture skill checkout."""
 import argparse
 from pathlib import Path
 import shutil
 
-SKILLS = ("archintera", "spatial-experience", "design-critique")
+SKILLS = ("arxintera", "spatial-experience", "design-critique", "archintera")
 ARCHITECTURE = ("architectural-design-workflow", "space-program", "arch-prompt")
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -43,7 +43,7 @@ def main():
     args = parser.parse_args()
     default = Path.home() / (".agents" if args.host == "codex" else ".claude") / "skills"
     install(args.destination or default, args.architecture_source)
-    print("Installed ArchIntera skills; refresh your agent.")
+    print("Installed ARXINTERA skills; refresh your agent.")
 
 if __name__ == "__main__":
     main()

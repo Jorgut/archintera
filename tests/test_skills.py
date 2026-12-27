@@ -32,7 +32,28 @@ class SkillsTest(unittest.TestCase):
             (dest / "design-critique").mkdir()
             with self.assertRaises(FileExistsError):
                 installer.install(dest)
+            self.assertFalse((dest / "arxintera").exists())
             self.assertFalse((dest / "archintera").exists())
+
+    def test_legacy_alias_points_to_installed_workflow(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            dest = Path(tmp)
+            installer.install(dest)
+            alias = dest / "archintera" / "SKILL.md"
+            target = alias.parent / "../arxintera/SKILL.md"
+            self.assertIn("(../arxintera/SKILL.md)", alias.read_text(encoding="utf-8"))
+            self.assertIn("name: arxintera\n", target.read_text(encoding="utf-8"))
+
+    def test_old_installation_is_preserved(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            dest = Path(tmp)
+            legacy = dest / "archintera" / "SKILL.md"
+            legacy.parent.mkdir()
+            legacy.write_bytes(b"custom legacy workflow")
+            with self.assertRaises(FileExistsError):
+                installer.install(dest)
+            self.assertEqual(legacy.read_bytes(), b"custom legacy workflow")
+            self.assertEqual(list(dest.iterdir()), [legacy.parent])
 
     def test_optional_architecture_install(self):
         with tempfile.TemporaryDirectory() as tmp:
