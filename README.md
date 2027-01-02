@@ -4,15 +4,25 @@
 
 [ARXINTERA · 界构 · Brand assets / 品牌资产](brand/README.md)
 
-Interdisciplinary design agent framework for architecture, spatial experience, HCI and AI-assisted design.
+ARXINTERA brings together interdisciplinary research, human–computer interaction, spatial experiences, AI and digital product design. We develop interactive exhibitions, websites and independent software.
 
-跨学科设计 Agent 框架，连接建筑、空间体验、品牌与数字交互。
+界构从事跨学科研究、人机交互、空间体验、AI 与数字产品设计，开展互动展陈、网站设计及独立软件开发。
 
-**Status:** v0.1.0 development preview. Agent behavior and host compatibility require validation.
+## ArxIxD · Film, Animation & Motion Design
 
-## ArxIxD · Architecture × Interaction Design
+**An ARXINTERA Studio.**
 
-[栏目定位与视觉用法 / Series identity](brand/arxixd/README.md) · [研究笔记 / Research](research/arxixd/README.md) · [影像目录 / Episodes](media/arxixd/README.md)
+ArxIxD 是界构旗下影像与动画创作工作室，独立承接品牌影片、建筑动画、产品演示与动态设计，持续制作「建筑 × 交互设计」原创研究系列。
+
+ArxIxD produces brand films, architectural animation, product demos and motion design for clients. Its original series, *Architecture × Interaction Design*, explores how spatial cues shape decisions.
+
+[工作室与署名 / Studio and credits](brand/arxixd/README.md) · [研究笔记 / Research](research/arxixd/README.md) · [研究系列目录 / Episodes](media/arxixd/README.md)
+
+## 设计工具 / Design framework
+
+本仓库收录建筑与空间体验研究、影像系列、品牌资料和跨学科设计 Agent 框架。
+
+The framework coordinates specialist skills for architecture, spatial experience, HCI and AI-assisted design. It is a v0.1.0 development preview. Agent behavior and host compatibility require validation.
 
 ## Skills
 
@@ -52,9 +62,9 @@ See [examples](examples/tasks.md), [integration contract](docs/integrations.md),
 
 ## Scope / 边界
 
-ARXINTERA coordinates specialist skills; it does not duplicate CAD, architectural calculations or document rendering. It is not a substitute for professional code compliance, engineering or construction approval. External capabilities must be installed and verified independently.
+The ARXINTERA framework coordinates specialist skills. It does not duplicate CAD, architectural calculations or document rendering. It is not a substitute for professional code compliance, engineering or construction approval. External capabilities must be installed and verified independently.
 
-ARXINTERA focuses on research and design methodology. INF. STUDIO is a separate design practice.
+ARXINTERA leads research and interaction design. ArxIxD produces commissioned films and animation. [INF. STUDIO](https://github.com/Jorgut/inf-studio) is the separate architecture and interiors practice. See [project credits](brand/arxixd/README.md) for work involving multiple teams.
 
 ## Development
 

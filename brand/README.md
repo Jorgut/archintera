@@ -25,15 +25,23 @@ The interlocking **x** spans the former **ch** position and matches the height o
 | White 白 | `#FFFFFF` | arx · tera |
 | Red 红 | `#FF0000` | i · n |
 
-## 研究系列 / Research series
+## 业务分工 / Studio roles
 
-[ArxIxD · Architecture × Interaction Design](arxixd/README.md)
+| 品牌 / Brand | 业务 / Work |
+| --- | --- |
+| ARXINTERA · 界构 | 跨学科研究、人机交互、空间交互、AI、互动展陈、网站与数字产品。 Interdisciplinary research, HCI, spatial interaction, AI, interactive exhibitions, websites and digital products. |
+| [ArxIxD](arxixd/README.md) · An ARXINTERA Studio | 独立承接影片、动画与动态设计制作，延续「建筑 × 交互设计」研究系列。 Film, animation and motion design commissions, plus the original Architecture × Interaction Design series. |
+| [INF. STUDIO](https://github.com/Jorgut/inf-studio) | 独立建筑与室内设计工作室，负责商业空间、门店 SI 与方案汇报漫游。 Architecture, interiors, commercial space, retail spatial identity and design presentation walkthroughs. |
+
+自制研究片使用 **ARXINTERA with ArxIxD**。客户影片以客户品牌为主，按约定署名。见 [ArxIxD 图标与署名规范](arxixd/README.md)。
+
+Use **ARXINTERA with ArxIxD** on original research films. Client films lead with the client’s identity and follow the [agreed production credit](arxixd/README.md).
 
 ## Brand name migration / 品牌名称迁移
 
-The current display name is **ARXINTERA · 界构**. Use ARXINTERA in new public copy, product attribution, portfolio credits, social profiles, agent instructions and editable presentation assets. The former name ArchIntera is a historical alias, not a separate active brand.
+The current display name is **ARXINTERA · 界构**. Use ARXINTERA for the parent studio in new copy, credits, social profiles, agent instructions and editable presentations. Preserve ArxIxD, INF. STUDIO, Moving Ground and independent product names. ArchIntera remains a historical alias.
 
-现行品牌统一使用 **ARXINTERA · 界构**，新作品、产品署名、社媒名称、Agent 工作规范和可编辑视觉资产均使用新版名称与 05B 红色 n 字标。INF. STUDIO、Moving Ground、ArxIxD 及独立产品保持各自名称。
+母品牌统一使用 **ARXINTERA · 界构** 与 05B 红色 n 字标。INF. STUDIO、Moving Ground、ArxIxD 及独立产品保持各自名称。
 
 Preserve historical records and the compatibility alias `archintera`. Do not mechanically rename existing bundle identifiers, product/subscription IDs, package/plugin IDs, email addresses, domain names or shared deployment URLs. Migrate those separately only after verifying redirects, update continuity, ownership and downstream dependencies.
 
@@ -41,6 +49,6 @@ Preserve historical records and the compatibility alias `archintera`. Do not mec
 
 ## Archive / 历史版本
 
-[ArchIntera original PNG / 旧版原图](archive/archintera/archintera-original.png) · Historical reference only. Use **ARXINTERA 05B Red n** for new work. 新项目统一使用上方的 **ARXINTERA 05B 红色 n**。
+[ArchIntera original PNG / 旧版原图](archive/archintera/archintera-original.png) · Use **ARXINTERA 05B Red n** for new parent studio credits. 母品牌新署名使用上方的 **ARXINTERA 05B 红色 n**。
 
 [Framework documentation / 框架说明](../README.md)
