@@ -2,7 +2,7 @@
 
 [<img src="brand/assets/arxintera-05b-red-n.png" alt="ARXINTERA · 界构" width="160" height="160">](brand/README.md)
 
-[ARXINTERA · 界构 · Brand assets / 品牌资产](brand/README.md)
+[品牌资产 / Brand assets](brand/README.md) · [ArxIxD](brand/arxixd/README.md) · [VOIDEX.IF](brand/voidex-if/README.md) · [版权与使用 / Copyright & permissions](brand/COPYRIGHT.md)
 
 ARXINTERA brings together interdisciplinary research, human–computer interaction, spatial experiences, AI and digital product design. We develop interactive exhibitions, websites and independent software.
 
@@ -17,6 +17,13 @@ ArxIxD 是界构旗下的影像与动画创作工作室，独立承接品牌影�
 ArxIxD produces brand films, architectural animation, product demos and motion design for clients. Its research series, *Architecture × Interaction Design*, explores how spatial cues shape decisions. Its original film series, **VOIDEX.IF**, began as **void.eclipsee** and explores dreamlike and surreal spaces.
 
 [工作室与署名 / Studio and credits](brand/arxixd/README.md) · [研究笔记 / Research](research/arxixd/README.md) · [原创系列目录 / Film series](media/arxixd/README.md)
+
+<p align="center">
+  <a href="brand/voidex-if/README.md"><img src="brand/voidex-if/assets/gate-orange.png" width="35%" alt="VOIDEX.IF · GATE 原橙主标志 / Orange signature"></a>
+  <a href="brand/voidex-if/README.md"><img src="brand/voidex-if/assets/gate-carbon.gif" width="62%" alt="VOID.EXIF 变为 VOIDEX.IF 的炭黑片头 / Carbon opening, VOID.EXIF becomes VOIDEX.IF"></a>
+</p>
+
+[VOIDEX.IF · 门口的一秒 / One Second at the Door](brand/voidex-if/README.md) · [版权与使用 / Copyright & permissions](brand/COPYRIGHT.md)
 
 ## 设计工具 / Design framework
 
@@ -37,7 +44,7 @@ The framework coordinates specialist skills for architecture, spatial experience
 Clone the repository and run the following from its root. The installer refuses to overwrite existing skills. Python 3 is required.
 
 ```sh
-git clone https://github.com/Jorgut/archintera.git arxintera
+git clone https://github.com/Jorgut/arxintera.git
 cd arxintera
 python3 scripts/install.py --host codex
 # or

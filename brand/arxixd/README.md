@@ -26,6 +26,8 @@ ArxIxD is the film and animation studio within ARXINTERA. We use cinematic story
 
 Use **ArxIxD** in text and `arxixd` in paths. The name, services and studio affiliation above form the three-line introduction for websites, proposals and profiles.
 
+© 2027 Altankhuu Jorgutyn / ARXINTERA · [版权与使用 / Copyright & permissions](../COPYRIGHT.md)
+
 ## 署名规范 / Production credits
 
 | 场景 / Placement | 中文署名 | English credit |
@@ -42,6 +44,10 @@ Use **ArxIxD** in text and `arxixd` in paths. The name, services and studio affi
 Lead with the client’s identity. Agree on a credit in the end titles, project description or portfolio, or supply an uncredited master. Credit each team for its own work. INF. STUDIO handles walkthroughs included in a design presentation. ArxIxD produces separately commissioned films and animations. Retain original credits on reissues.
 
 ## VOIDEX.IF · 原创影像系列 / Original film series
+
+[<img src="../voidex-if/assets/gate-carbon.gif" width="520" alt="VOIDEX.IF · GATE 炭黑片头 / Carbon opening">](../voidex-if/README.md)
+
+[门口的一秒 · 标志与片头 / One Second at the Door · Identity and opening](../voidex-if/README.md)
 
 **void.eclipsee** 是 **VOIDEX.IF** 的前身。ArxIxD 以 **VOIDEX.IF** 发布该系列新作，延续对梦核、阈限空间与超现实叙事的探索。旧作保留原片名及首发署名。商业委托统一由 ArxIxD 承接。
 

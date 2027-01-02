@@ -1,5 +1,9 @@
 # ARXINTERA · 界构
 
+[ArxIxD 影像工作室 / Film studio](arxixd/README.md) · [VOIDEX.IF 原创影像 / Original films](voidex-if/README.md) · [版权与使用 / Copyright & permissions](COPYRIGHT.md)
+
+## 母品牌 / Parent identity
+
 [<img src="assets/arxintera-05b-red-n.png" alt="ARXINTERA pixel wordmark on black with a white interlocking x, red diagonal i and red n" width="280" height="280">](assets/arxintera-05b-red-n.svg)
 
 **05B · Red n**　/　**05B · 红色 n**
@@ -8,6 +12,8 @@
 | --- | --- |
 | [SVG](assets/arxintera-05b-red-n.svg) | Scalable vector outlines for layouts and large displays. 排版和大尺寸展示用矢量轮廓。 |
 | [PNG](assets/arxintera-05b-red-n.png) | 1080 × 1080 px, sRGB. Square avatars and raster previews. 方形头像与位图预览。 |
+
+© 2026–2027 Altankhuu Jorgutyn / ARXINTERA · [版权与使用 / Copyright & permissions](COPYRIGHT.md)
 
 ## Lettering / 字标
 
@@ -36,6 +42,13 @@ The interlocking **x** spans the former **ch** position and matches the height o
 自制研究片使用 **ARXINTERA with ArxIxD**。客户影片以客户品牌为主，按约定署名。见 [ArxIxD 图标与署名规范](arxixd/README.md)。
 
 Use **ARXINTERA with ArxIxD** on original research films. Client films lead with the client’s identity and follow the [agreed production credit](arxixd/README.md).
+
+## 影像标识 / Film identities
+
+| [ArxIxD](arxixd/README.md) | [VOIDEX.IF](voidex-if/README.md) |
+| :---: | :---: |
+| [<img src="arxixd/assets/arxixd.png" width="196" alt="ArxIxD 工作室标志 / Studio mark">](arxixd/README.md) | [<img src="voidex-if/assets/gate-orange.png" width="196" alt="VOIDEX.IF 原橙组合标志 / Orange signature">](voidex-if/README.md) |
+| 影像制作 / Film production | 原创系列 / Original series |
 
 ## Brand name migration / 品牌名称迁移
 

@@ -6,6 +6,8 @@
 
 ArxIxD’s original film series **VOIDEX.IF** began as **void.eclipsee**. It explores dreamlike architecture, liminal spaces and surreal narratives. New films use **VOIDEX.IF**. Earlier releases retain their original titles and credits.
 
+[VOIDEX.IF · 标志、品牌故事与片头 / Identity, story and opening](../../brand/voidex-if/README.md) · [版权与使用 / Copyright & permissions](../../brand/COPYRIGHT.md)
+
 ## 建筑 × 交互设计 / Architecture × Interaction Design
 
 研究与制作共同署名为 **ARXINTERA with ArxIxD**。
