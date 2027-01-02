@@ -1,8 +1,16 @@
-# ArxIxD · 原创研究系列 / Research films
+# ArxIxD · 原创系列 / Film series
 
-本页收录 ArxIxD 制作的「建筑 × 交互设计」系列。研究与制作共同署名为 **ARXINTERA with ArxIxD**。
+## void.eclipsee · 实验影像 / Experimental films
 
-This index covers the *Architecture × Interaction Design* series produced by ArxIxD with ARXINTERA.
+ArxIxD 的实验影像系列，探索梦境中的建筑、阈限空间与超现实叙事。早期作品保留原片名和首发署名。
+
+**void.eclipsee** is an experimental film series by ArxIxD about dreamlike architecture, liminal spaces and surreal narratives. Earlier films retain their original titles and credits.
+
+## 建筑 × 交互设计 / Architecture × Interaction Design
+
+研究与制作共同署名为 **ARXINTERA with ArxIxD**。
+
+Research films carry the joint credit **ARXINTERA with ArxIxD**.
 
 | 编号 / ID | 选题 / Episode | 进度 / Stage | 依据 / Evidence |
 | --- | --- | --- | --- |

@@ -12,11 +12,11 @@ ARXINTERA brings together interdisciplinary research, human–computer interacti
 
 **An ARXINTERA Studio.**
 
-ArxIxD 是界构旗下影像与动画创作工作室，独立承接品牌影片、建筑动画、产品演示与动态设计，持续制作「建筑 × 交互设计」原创研究系列。
+ArxIxD 是界构旗下的影像与动画创作工作室，独立承接品牌影片、建筑动画、产品演示与动态设计。工作室制作「建筑 × 交互设计」研究系列和 **void.eclipsee** 实验影像系列。
 
-ArxIxD produces brand films, architectural animation, product demos and motion design for clients. Its original series, *Architecture × Interaction Design*, explores how spatial cues shape decisions.
+ArxIxD produces brand films, architectural animation, product demos and motion design for clients. Its research series, *Architecture × Interaction Design*, explores how spatial cues shape decisions. Its experimental film series, **void.eclipsee**, explores dreamlike and surreal spaces.
 
-[工作室与署名 / Studio and credits](brand/arxixd/README.md) · [研究笔记 / Research](research/arxixd/README.md) · [研究系列目录 / Episodes](media/arxixd/README.md)
+[工作室与署名 / Studio and credits](brand/arxixd/README.md) · [研究笔记 / Research](research/arxixd/README.md) · [原创系列目录 / Film series](media/arxixd/README.md)
 
 ## 设计工具 / Design framework
 

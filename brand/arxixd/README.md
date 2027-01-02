@@ -14,7 +14,7 @@ ArxIxD is the film and animation studio within ARXINTERA. We use cinematic story
 | 品牌影像 / Film | 品牌宣传片、企业影片、商业广告与社媒短片。 Brand films, corporate films, commercials and social shorts. |
 | 建筑动画 / Architectural animation | 独立委托的建筑漫游、空间叙事与房地产宣传动画。 Standalone architectural walkthroughs, spatial narratives and property films. |
 | 产品与动态设计 / Motion design | 产品发布片、应用演示、动态图形与品牌动效。 Launch films, app demos, motion graphics and animated identities. |
-| 实验短片 / Experimental shorts | 空间影像、AI 辅助创作与原创研究影片。 Spatial films, AI-assisted work and original research films. |
+| 原创系列 / Original series | 「建筑 × 交互设计」研究片与 **void.eclipsee** 实验影像。 Research films on architecture and interaction design, and experimental films in the **void.eclipsee** series. |
 
 ## 工作室标志 / Studio mark
 
@@ -33,12 +33,25 @@ Use **ArxIxD** in text and `arxixd` in paths. The name, services and studio affi
 | 商业影片 / Commissioned film | 影像制作 · ArxIxD | **Produced by ArxIxD** |
 | 动画与动态设计 / Animation | 动画与动态设计 · ArxIxD | **Animation & Motion Design by ArxIxD** |
 | 自制研究片 / Original research film | **ARXINTERA with ArxIxD** | **ARXINTERA with ArxIxD** |
+| 实验影像 / Experimental series | **void.eclipsee**<br>ArxIxD 实验影像系列 | **void.eclipsee**<br>An experimental film series by ArxIxD |
 | 空间与影片 / Space and film | 空间设计 · INF. STUDIO<br>影像制作 · ArxIxD | Spatial Design by INF. STUDIO<br>Produced by ArxIxD |
 | 交互与影片 / Interaction and film | 交互体验设计 · ARXINTERA<br>影像制作 · ArxIxD | Interaction Design by ARXINTERA<br>Produced by ArxIxD |
 
 客户品牌优先。按双方约定在片尾、项目说明或作品集署名，约定无署名时交付无标版。联合项目按实际交付分项署名。随空间设计交付的汇报漫游归 INF. STUDIO，另行委托的影片或动画归 ArxIxD。旧作重映保留首发署名。
 
 Lead with the client’s identity. Agree on a credit in the end titles, project description or portfolio, or supply an uncredited master. Credit each team for its own work. INF. STUDIO handles walkthroughs included in a design presentation. ArxIxD produces separately commissioned films and animations. Retain original credits on reissues.
+
+## void.eclipsee · 实验影像系列 / Experimental film series
+
+**void.eclipsee** 是 ArxIxD 旗下的实验影像系列，聚焦梦核、阈限空间与超现实叙事。新作可在片名下标注系列名和制作方。早期作品保留原片名及首发署名。商业委托统一由 ArxIxD 承接。
+
+**void.eclipsee** is an experimental film series by ArxIxD exploring dreamcore, liminal spaces and surreal narratives. New films can carry the series line beneath the title. Keep original titles and credits on earlier films. Use ArxIxD for commercial commissions.
+
+## 制作工具 / Production tools
+
+实际使用 [FrameKit](https://github.com/Jorgut/framekit) 时，可在幕后记录或技术案例中注明 **Made with FrameKit**。制作署名仍归 ArxIxD。
+
+Use **Made with FrameKit** in process notes or case studies when the project used the tool. Keep the production credit with ArxIxD.
 
 ## 原创研究系列 / Architecture × Interaction Design
 
