@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080" role="img" aria-label="ArxIxD">
+<title>ArxIxD</title>
+<desc>Series icon for Architecture × Interaction Design. Based on the ARXINTERA 05B letterforms.</desc>
+<rect width="1080" height="1080" fill="#000000"/>
+<g transform="translate(8 -55) scale(1.055)"><path data-letter="a" transform="translate(80 341.375) scale(14.875 14.875)" fill="#FFFFFF" fill-rule="evenodd" d="M0 2H1V1H2V0H8V1H9V2H10V11H7V10H6V11H2V10H1V9H0V6H1V5H2V4H7V3H0ZM3 6H7V8H3Z"/><path data-letter="r" transform="translate(254.25 341.375) scale(14.875 14.875)" fill="#FFFFFF" fill-rule="evenodd" d="M0 0H3V1H4V0H8V1H9V2H8V3H7V4H6V3H4V4H3V11H0Z"/><path data-letter="x" transform="translate(413.625 341.375) scale(14.6875 10.916666666666666)" fill="#FFFFFF" fill-rule="evenodd" d="M0 0h4v1h-4ZM18 0h4v1h-4ZM0 1h5v1h-5ZM17 1h5v1h-5ZM0 2h7v1h-7ZM15 2h7v1h-7ZM2 3h6v1h-6ZM14 3h6v1h-6ZM3 4h7v1h-7ZM12 4h7v1h-7ZM5 5h4v1h-4ZM11 5h6v1h-6ZM6 6h1v1h-1ZM9 6h7v1h-7ZM8 7h6v1h-6ZM6 8h7v1h-7ZM15 8h1v1h-1ZM5 9h6v1h-6ZM13 9h4v1h-4ZM3 10h7v1h-7ZM12 10h7v1h-7ZM2 11h6v1h-6ZM14 11h6v1h-6ZM0 12h7v1h-7ZM15 12h7v1h-7ZM0 13h5v1h-5ZM17 13h5v1h-5ZM0 14h4v1h-4ZM18 14h4v1h-4Z"/></g>
+<g fill-rule="evenodd">
+<path fill="#FF0000" transform="translate(242 553) scale(15)" d="M0 0H9V3H6V12H9V15H0V12H3V3H0Z"/>
+<path fill="#FFFFFF" transform="translate(402 605) scale(15.5 11.55)" d="M0 0h4v1h-4ZM18 0h4v1h-4ZM0 1h5v1h-5ZM17 1h5v1h-5ZM0 2h7v1h-7ZM15 2h7v1h-7ZM2 3h6v1h-6ZM14 3h6v1h-6ZM3 4h7v1h-7ZM12 4h7v1h-7ZM5 5h4v1h-4ZM11 5h6v1h-6ZM6 6h1v1h-1ZM9 6h7v1h-7ZM8 7h6v1h-6ZM6 8h7v1h-7ZM15 8h1v1h-1ZM5 9h6v1h-6ZM13 9h4v1h-4ZM3 10h7v1h-7ZM12 10h7v1h-7ZM2 11h6v1h-6ZM14 11h6v1h-6ZM0 12h7v1h-7ZM15 12h7v1h-7ZM0 13h5v1h-5ZM17 13h5v1h-5ZM0 14h4v1h-4ZM18 14h4v1h-4Z"/>
+<path fill="#FFFFFF" transform="translate(773 553) scale(15)" d="M0 0H9V1H11V2H12V4H13V11H12V13H11V14H9V15H0ZM3 3V12H8V11H9V10H10V5H9V4H8V3Z"/>
+</g>
+</svg>
