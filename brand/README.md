@@ -30,7 +30,7 @@ The interlocking **x** spans the former **ch** position and matches the height o
 | 品牌 / Brand | 业务 / Work |
 | --- | --- |
 | ARXINTERA · 界构 | 跨学科研究、人机交互、空间交互、AI、互动展陈、网站与数字产品。 Interdisciplinary research, HCI, spatial interaction, AI, interactive exhibitions, websites and digital products. |
-| [ArxIxD](arxixd/README.md) · An ARXINTERA Studio | 独立承接影片、动画与动态设计，制作「建筑 × 交互设计」研究系列与 **void.eclipsee** 实验影像系列。 Film, animation and motion design commissions, the Architecture × Interaction Design research series and the **void.eclipsee** experimental film series. |
+| [ArxIxD](arxixd/README.md) · An ARXINTERA Studio | 独立承接影片、动画与动态设计，制作「建筑 × 交互设计」研究系列与原创影像系列 **VOIDEX.IF**（前身为 **void.eclipsee**）。<br>Film, animation and motion design commissions, the Architecture × Interaction Design research series and the original film series **VOIDEX.IF** (formerly **void.eclipsee**). |
 | [INF. STUDIO](https://github.com/Jorgut/inf-studio) | 独立建筑与室内设计工作室，负责商业空间、门店 SI 与方案汇报漫游。 Architecture, interiors, commercial space, retail spatial identity and design presentation walkthroughs. |
 
 自制研究片使用 **ARXINTERA with ArxIxD**。客户影片以客户品牌为主，按约定署名。见 [ArxIxD 图标与署名规范](arxixd/README.md)。
